@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Little Steps | Daycare Management</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">✿</span><span>Little Steps <small>DAYCARE MANAGEMENT</small></span></div>
+    <div id="headerUser" class="header-user hidden"></div>
+  </header>
+
+  <main>
+    <section id="authView" class="auth-wrap">
+      <div class="welcome-panel">
+        <div class="flower">✿</div>
+        <p class="eyebrow">A happy place to grow</p>
+        <h1>Care, learning<br>and little adventures.</h1>
+        <p class="muted">A simple, connected space for daycare administrators, parents and staff.</p>
+        <div class="welcome-points"><span>✓ Child records</span><span>✓ Bookings & attendance</span><span>✓ Simple reports</span></div>
+      </div>
+      <div class="auth-card">
+        <h2>Welcome back</h2>
+        <p class="muted">Sign in to continue to your dashboard.</p>
+        <form id="loginForm">
+          <label>Email address</label><input id="loginEmail" type="email" placeholder="you@example.com" required>
+          <label>Password</label><input id="loginPassword" type="password" placeholder="Enter password" required>
+          <button class="btn primary full" type="submit">Sign in</button>
+        </form>
+        <p class="small center">New parent? <a href="#" id="showRegister">Create an account</a></p>
+        <div class="demo-box"><b>Demo accounts</b><br>Admin: admin@littlesteps.com / admin123<br>Parent: parent@demo.com / parent123<br>Staff: staff@demo.com / staff123</div>
+        <p id="authMessage" class="message"></p>
+      </div>
+    </section>
+
+    <section id="registerView" class="auth-wrap hidden">
+      <div class="auth-card register-card">
+        <h2>Create parent account</h2><p class="muted">Register to request a place for your child.</p>
+        <form id="registerForm">
+          <label>Full name</label><input id="regName" required placeholder="Your name">
+          <label>Email address</label><input id="regEmail" type="email" required placeholder="you@example.com">
+          <label>Password</label><input id="regPassword" type="password" minlength="6" required placeholder="At least 6 characters">
+          <button class="btn primary full" type="submit">Create account</button>
+        </form>
+        <p class="small center">Already registered? <a href="#" id="showLogin">Sign in</a></p>
+        <p id="registerMessage" class="message"></p>
+      </div>
+    </section>
+
+    <section id="appView" class="app-layout hidden">
+      <aside class="sidebar">
+        <div class="side-label">WORKSPACE</div>
+        <nav id="navLinks"></nav>
+        <div class="sidebar-bottom"><div class="avatar" id="sideAvatar">A</div><div><b id="sideName">Admin</b><small id="sideRole">Administrator</small></div></div>
+      </aside>
+      <section class="content">
+        <div class="page-heading"><div><p class="eyebrow" id="pageEyebrow">OVERVIEW</p><h1 id="pageTitle">Dashboard</h1><p class="muted" id="pageSubtitle">Here is what's happening today.</p></div><button class="btn outline" id="logoutBtn">Log out</button></div>
+        <div id="pageContent"></div>
+      </section>
+    </section>
+  </main>
+  <div id="toast" class="toast"></div>
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
